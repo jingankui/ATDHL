@@ -1,0 +1,94 @@
+{
+  "datasets": [
+    {
+      "name": "sample",
+      "enabled": true,
+      "input_d": "ATDHL-BaseIndex/tests/punch_sample.gr",
+      "coordinates": "",
+      "punch_U": 8,
+      "punch_M": 2
+    },
+    {
+      "name": "BAY",
+      "enabled": false,
+      "input_d": "data/USA-road-BAY/USA-road-d.BAY.gr",
+      "coordinates": "data/USA-road-BAY/USA-road-d.BAY.co",
+      "punch_U": 4096,
+      "punch_M": 16
+    },
+    {
+      "name": "NY",
+      "enabled": false,
+      "input_d": "data/USA-road-NY/USA-road-d.NY.gr",
+      "coordinates": "data/USA-road-NY/USA-road-d.NY.co",
+      "punch_U": 4096,
+      "punch_M": 16
+    },
+    {
+      "name": "COL",
+      "enabled": false,
+      "input_d": "data/USA-road-COL/USA-road-d.COL.gr",
+      "coordinates": "data/USA-road-COL/USA-road-d.COL.co",
+      "punch_U": 4096,
+      "punch_M": 16
+    },
+    {
+      "name": "CTR",
+      "enabled": false,
+      "input_d": "data/USA-road-CTR/USA-road-d.CTR.gr",
+      "coordinates": "data/USA-road-CTR/USA-road-d.CTR.co",
+      "punch_U": 4096,
+      "punch_M": 16
+    },
+    {
+      "name": "FLA",
+      "enabled": false,
+      "input_d": "data/USA-road-FLA/USA-road-d.FLA.gr",
+      "coordinates": "data/USA-road-FLA/USA-road-d.FLA.co",
+      "punch_U": 4096,
+      "punch_M": 16
+    },
+    {
+      "name": "LKS",
+      "enabled": false,
+      "input_d": "data/USA-road-LKS/USA-road-d.LKS.gr",
+      "coordinates": "data/USA-road-LKS/USA-road-d.LKS.co",
+      "punch_U": 4096,
+      "punch_M": 16
+    },
+     {
+      "name": "EUS",
+      "enabled": false,
+      "input_d": "data/USA-road-EUS/USA-road-d.EUS.gr",
+      "coordinates": "data/USA-road-EUS/USA-road-d.EUS.co",
+      "punch_U": 4096,
+      "punch_M": 16
+    }
+  ],
+  "backends": [
+    "ech-dynamic",
+    "spoch",
+    "traditional"
+  ],
+  "output_root": "results/ATDHL_FullPipeline",
+  "threads": 8,
+  "density": 1,
+  "categories": 8,
+  "attribute_mode": "uniform",
+  "seed": 20261201,
+  "component": "require",
+  "symmetry": "strict",
+  "punch_C": 2,
+  "punch_f": 10,
+  "punch_FI": 16,
+  "ch_verify": 1000,
+  "ch_query_bench": 1000,
+  "spoch_max_pop": 5000,
+  "spoch_selection_fraction": 1.0,
+  "verify_same_pairs": 1000,
+  "verify_boundary_pairs": 100,
+  "max_boundary_pairs": 6000000,
+  "max_fill_edges_per_instance": 10000000,
+  "max_label_entries_per_instance": 650000000,
+  "verify_constraint_filters": 100
+}
