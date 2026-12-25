@@ -1,0 +1,4 @@
+*.cpp -text
+*.hpp -text
+*.sh text eol=lf
+Makefile text eol=lf
